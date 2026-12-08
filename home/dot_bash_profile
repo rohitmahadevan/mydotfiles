@@ -1,3 +1,2 @@
-# Keep bash history across sessions, with timestamps.
-export HISTSIZE=100000 HISTFILESIZE=100000 HISTTIMEFORMAT='%F %T '
-shopt -s histappend
+# Login bash shells read only this file; the settings live in ~/.bashrc.
+[ -f ~/.bashrc ] && . ~/.bashrc
