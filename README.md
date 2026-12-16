@@ -14,6 +14,7 @@ Personal dotfiles for macOS, managed with [chezmoi](https://www.chezmoi.io).
 | `home/private_Library/private_Application Support/iTerm2/DynamicProfiles/catppuccin-mocha.json` | iTerm2 dynamic profile |
 | `home/private_Library/private_Application Support/private_Code/User/settings.json` | VS Code user settings |
 | `home/.chezmoiscripts/run_onchange_install-packages.sh.tmpl` | Runs `brew bundle install --no-upgrade` whenever `mac/Brewfile` changes (installs missing packages, skips upgrading outdated ones) |
+| `home/.chezmoiscripts/run_onchange_iterm2-settings.sh` | Sets global iTerm2 preferences with `defaults write` (Cmd +/- change font size without resizing the window); re-runs when the script changes |
 | `mac/Brewfile` | Homebrew taps, formulae, casks and Go tools |
 | `legacy/.p10k.zsh` | Old Powerlevel10k config, kept for reference |
 | `legacy/fish/` | Old fish + Oh My Fish config, kept for reference |
