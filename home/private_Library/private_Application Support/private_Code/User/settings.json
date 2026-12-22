@@ -16,5 +16,6 @@
         "vs-kubernetes.crd-code-completion": "enabled"
     },
     "redhat.telemetry.enabled": false,
-    "workbench.startupEditor": "none"
+    "workbench.startupEditor": "none",
+    "go.toolsManagement.autoUpdate": true
 }
