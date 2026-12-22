@@ -210,5 +210,9 @@ command -v kubebuilder >/dev/null && source <(kubebuilder completion zsh)
 # sofka shell completion; its autoloaded _sofka only registers itself on the first Tab, so source it eagerly
 command -v sofka >/dev/null && source <(sofka completion zsh)
 
+# Rust: rustup is keg-only in Homebrew, so its rustc/cargo proxies live in the keg's bin;
+# ~/.cargo/bin holds binaries from `cargo install`
+export PATH="/opt/homebrew/opt/rustup/bin:$HOME/.cargo/bin:$PATH"
+
 # Hermes Agent command
 case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
