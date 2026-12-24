@@ -214,5 +214,8 @@ command -v sofka >/dev/null && source <(sofka completion zsh)
 # ~/.cargo/bin holds binaries from `cargo install`
 export PATH="/opt/homebrew/opt/rustup/bin:$HOME/.cargo/bin:$PATH"
 
+# VS Code CLI (`code`), needed by `brew bundle` for the Brewfile's vscode lines
+export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
+
 # Hermes Agent command
 case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
